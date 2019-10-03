@@ -8,10 +8,10 @@
 * Student can reply to assignment(making notification)
 * Teacher can do action on the student's notification
 ## Technologies:
-Asp.Net Core 2.2
-Angular 7
-EF Core (Code-First)
-Linq
-Bootstrap
+* Asp.Net Core 2.2
+* Angular 7
+* EF Core (Code-First)
+* Linq
+* Bootstrap
 
 ***
