@@ -7,6 +7,7 @@
 * Teacher can see belongs assignments 
 * Student can reply to assignment(making notification)
 * Teacher can do action on the student's notification
+* Upload manager
 ## Technologies:
 * Asp.Net Core 2.2
 * Angular 7
